@@ -1,0 +1,9 @@
+services:
+  favoritefeeds:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: favoritefeeds-server
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
